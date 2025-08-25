@@ -1,46 +1,92 @@
-# Getting Started with Create React App
+# Friends Merchandise Store
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React + TypeScript + TailwindCSS website for Friends TV show merchandise, designed for Shopify integration.
+
+## Features
+
+- 🎨 **Friends-themed Design**: Authentic color scheme and fonts
+- 📱 **Responsive Layout**: Mobile-first design approach
+- ✨ **Animations**: Smooth transitions and hover effects
+- 🛒 **Product Showcase**: Interactive product cards with categories
+- 🎪 **Hero Section**: Eye-catching landing area with themed elements
+- 📝 **TypeScript**: Type-safe development experience
+
+## Getting Started
+
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+2. **Start development server**:
+   ```bash
+   npm start
+   ```
+   Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+
+3. **Build for production**:
+   ```bash
+   npm run build
+   ```
+
+## Project Structure
+
+```
+src/
+├── components/          # Reusable React components
+│   ├── Header.tsx      # Navigation header
+│   ├── Hero.tsx        # Landing hero section
+│   ├── ProductCard.tsx # Individual product display
+│   ├── ProductGrid.tsx # Product listing grid
+│   ├── FeaturesSection.tsx # Features showcase
+│   └── Footer.tsx      # Site footer
+├── types/              # TypeScript type definitions
+├── assets/             # Static assets (images, etc.)
+└── pages/              # Page components
+```
+
+## Shopify Integration
+
+This project is structured to be easily integrated with Shopify:
+
+- Product data structure matches Shopify's format
+- Components are modular and can be adapted to Shopify's Liquid templating
+- TailwindCSS classes can be compiled and included in Shopify themes
+- TypeScript interfaces align with Shopify's product schema
+
+## Friends Themes
+
+The site includes several Friends-themed product categories:
+- **Central Perk**: Coffee shop themed items
+- **Lobster**: "You're my lobster" romance items  
+- **Pivot**: Ross's moving day references
+- **Smelly Cat**: Phoebe's iconic song merchandise
+- **How You Doin'?**: Joey's pickup line items
+
+## Color Scheme
+
+- **Friends Yellow**: `#FFD700` - Primary brand color
+- **Friends Orange**: `#FF4500` - Accent color
+- **Friends Purple**: `#800080` - Text and buttons
+- **Friends Blue**: `#4169E1` - Links and highlights
+- **Friends Green**: `#32CD32` - Success states
+- **Friends Red**: `#DC143C` - Hover states
+
+## Development Notes
+
+- Uses Create React App with TypeScript template
+- TailwindCSS configured with custom Friends theme
+- Responsive design with mobile-first approach
+- Placeholder images used (replace with actual product photos)
+- Ready for cart functionality implementation
 
 ## Available Scripts
 
-In the project directory, you can run:
+- `npm start` - Runs the app in development mode
+- `npm test` - Launches the test runner
+- `npm run build` - Builds the app for production
+- `npm run eject` - One-way operation to customize build config
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+*"Could this BE any more awesome?"* 😄
